@@ -1,5 +1,3 @@
-## Core Experience Schema
-
 ### Directive
 
 Store verified, factual professional experiences that serve as the foundation for all tailored bullet generation.
